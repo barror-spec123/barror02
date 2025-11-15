@@ -1,0 +1,1172 @@
+<!doctype html>
+<html lang="id">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BARROR ANNABILLUTTHORIQ - Portfolio</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #0f766e 0%, #14b8a6 50%, #5eead4 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .skill-item {
+            transition: all 0.3s ease;
+        }
+        
+        .skill-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .typing-animation {
+            border-right: 2px solid #f59e0b;
+            animation: blink 1s infinite;
+        }
+        
+        @keyframes blink {
+            0%, 50% { border-color: #f59e0b; }
+            51%, 100% { border-color: transparent; }
+        }
+        
+        .profile-image {
+            width: 200px;
+            height: 200px;
+            background: linear-gradient(135deg, #e5e7eb, #f3f4f6);
+            border: 4px solid white;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: #f59e0b;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .section-padding {
+            padding: 80px 0;
+        }
+    </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="bg-gray-50"><!-- Navigation -->
+  <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+   <div class="max-w-6xl mx-auto px-4">
+    <div class="flex justify-between items-center py-4">
+     <div class="text-xl font-bold text-teal-700">
+      BARROR
+     </div>
+     <div class="hidden md:flex space-x-8"><a href="#home" class="nav-link text-gray-700 hover:text-teal-600">Home</a> <a href="#about" class="nav-link text-gray-700 hover:text-teal-600">About</a> <a href="#skills" class="nav-link text-gray-700 hover:text-teal-600">Skills</a> <a href="#projects" class="nav-link text-gray-700 hover:text-teal-600">Projects</a> <a href="#contact" class="nav-link text-gray-700 hover:text-teal-600">Contact</a>
+     </div><button id="mobile-menu-btn" class="md:hidden text-gray-700"> <i class="fas fa-bars text-xl"></i> </button>
+    </div>
+    <div id="mobile-menu" class="md:hidden hidden pb-4"><a href="#home" class="block py-2 text-gray-700 hover:text-teal-600">Home</a> <a href="#about" class="block py-2 text-gray-700 hover:text-teal-600">About</a> <a href="#skills" class="block py-2 text-gray-700 hover:text-teal-600">Skills</a> <a href="#projects" class="block py-2 text-gray-700 hover:text-teal-600">Projects</a> <a href="#contact" class="block py-2 text-gray-700 hover:text-teal-600">Contact</a>
+    </div>
+   </div>
+  </nav><!-- Hero Section -->
+  <section id="home" class="gradient-bg text-white min-h-full flex items-center section-padding">
+   <div class="max-w-6xl mx-auto px-4 text-center">
+    <div class="profile-image rounded-full mx-auto mb-8 flex items-center justify-center"><i class="fas fa-user text-6xl text-gray-400"></i>
+    </div>
+    <h1 id="hero-name" class="text-4xl md:text-6xl font-bold mb-4">BARROR ANNABILLUTTHORIQ</h1>
+    <p id="hero-description" class="text-xl md:text-2xl mb-8 typing-animation">Pelajar Kelas IX | Calon Web Developer</p>
+    <div class="flex justify-center space-x-4"><a href="#about" class="bg-amber-400 text-teal-800 px-8 py-3 rounded-full font-semibold hover:bg-amber-300 transition duration-300"> Tentang Saya </a> <a href="#contact" class="border-2 border-amber-400 text-amber-400 px-8 py-3 rounded-full font-semibold hover:bg-amber-400 hover:text-teal-800 transition duration-300"> Hubungi Saya </a>
+    </div>
+   </div>
+  </section><!-- About Section -->
+  <section id="about" class="bg-white section-padding">
+   <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-16 fade-in">
+     <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Tentang Saya</h2>
+     <div class="w-20 h-1 bg-amber-500 mx-auto"></div>
+    </div>
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+     <div class="fade-in">
+      <div class="bg-gray-100 rounded-lg p-8 h-80 flex items-center justify-center"><i class="fas fa-graduation-cap text-8xl text-teal-600"></i>
+      </div>
+     </div>
+     <div class="fade-in">
+      <h3 class="text-2xl font-bold text-gray-800 mb-6">Profil Singkat</h3>
+      <p id="about-description" class="text-gray-600 mb-6 leading-relaxed">Halo! Saya BARROR ANNABILLUTTHORIQ, seorang pelajar kelas IX di IBS PKMKK (Islamic Boarding School Padepokan Kyai Mudrikah Kembang Kuning). Meskipun masih berusia 13 tahun, saya memiliki passion yang besar dalam dunia teknologi, khususnya web development.</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+       <div class="bg-teal-50 p-4 rounded-lg">
+        <h4 class="font-semibold text-teal-700 mb-2">Nama</h4>
+        <p class="text-gray-700">BARROR ANNABILLUTTHORIQ</p>
+       </div>
+       <div class="bg-teal-50 p-4 rounded-lg">
+        <h4 class="font-semibold text-teal-700 mb-2">Kelas</h4>
+        <p class="text-gray-700">IX (Sembilan)</p>
+       </div>
+       <div class="bg-teal-50 p-4 rounded-lg">
+        <h4 class="font-semibold text-teal-700 mb-2">Sekolah</h4>
+        <p class="text-gray-700">IBS PKMKK</p>
+       </div>
+       <div class="bg-teal-50 p-4 rounded-lg">
+        <h4 class="font-semibold text-teal-700 mb-2">Umur</h4>
+        <p class="text-gray-700">13 Tahun</p>
+       </div>
+      </div>
+      <div class="mt-6 text-center"><button onclick="showMessages()" class="bg-teal-600 text-white px-6 py-3 rounded-lg hover:bg-teal-700 transition duration-300 inline-flex items-center"> <i class="fas fa-envelope mr-2"></i> Lihat Pesan Masuk <span id="message-count" class="ml-2 bg-red-500 text-white text-xs px-2 py-1 rounded-full hidden">0</span> </button>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section><!-- Skills Section -->
+  <section id="skills" class="bg-gray-50 section-padding">
+   <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-16 fade-in">
+     <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Keahlian</h2>
+     <div class="w-20 h-1 bg-amber-500 mx-auto"></div>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+     <div class="skill-item bg-white p-6 rounded-lg shadow-md text-center fade-in cursor-pointer" onclick="showSkillDetail('html')"><i class="fab fa-html5 text-4xl text-orange-500 mb-4"></i>
+      <h3 class="font-semibold text-gray-800">HTML</h3>
+      <p class="text-sm text-gray-600 mt-2">Struktur Web</p>
+      <div class="mt-3">
+       <div class="bg-gray-200 rounded-full h-2">
+        <div class="bg-orange-500 h-2 rounded-full" style="width: 85%"></div>
+       </div><span class="text-xs text-gray-500 mt-1 block">85% - Mahir</span>
+      </div>
+     </div>
+     <div class="skill-item bg-white p-6 rounded-lg shadow-md text-center fade-in cursor-pointer" onclick="showSkillDetail('css')"><i class="fab fa-css3-alt text-4xl text-blue-500 mb-4"></i>
+      <h3 class="font-semibold text-gray-800">CSS</h3>
+      <p class="text-sm text-gray-600 mt-2">Styling &amp; Layout</p>
+      <div class="mt-3">
+       <div class="bg-gray-200 rounded-full h-2">
+        <div class="bg-blue-500 h-2 rounded-full" style="width: 80%"></div>
+       </div><span class="text-xs text-gray-500 mt-1 block">80% - Mahir</span>
+      </div>
+     </div>
+     <div class="skill-item bg-white p-6 rounded-lg shadow-md text-center fade-in cursor-pointer" onclick="showSkillDetail('javascript')"><i class="fab fa-js-square text-4xl text-yellow-500 mb-4"></i>
+      <h3 class="font-semibold text-gray-800">JavaScript</h3>
+      <p class="text-sm text-gray-600 mt-2">Interaktivitas</p>
+      <div class="mt-3">
+       <div class="bg-gray-200 rounded-full h-2">
+        <div class="bg-yellow-500 h-2 rounded-full" style="width: 75%"></div>
+       </div><span class="text-xs text-gray-500 mt-1 block">75% - Menengah</span>
+      </div>
+     </div>
+     <div class="skill-item bg-white p-6 rounded-lg shadow-md text-center fade-in cursor-pointer" onclick="showSkillDetail('design')"><i class="fas fa-paint-brush text-4xl text-purple-500 mb-4"></i>
+      <h3 class="font-semibold text-gray-800">Design</h3>
+      <p class="text-sm text-gray-600 mt-2">UI/UX Design</p>
+      <div class="mt-3">
+       <div class="bg-gray-200 rounded-full h-2">
+        <div class="bg-purple-500 h-2 rounded-full" style="width: 70%"></div>
+       </div><span class="text-xs text-gray-500 mt-1 block">70% - Menengah</span>
+      </div>
+     </div>
+     <div class="skill-item bg-white p-6 rounded-lg shadow-md text-center fade-in cursor-pointer" onclick="showSkillDetail('belajar')"><i class="fas fa-book text-4xl text-green-500 mb-4"></i>
+      <h3 class="font-semibold text-gray-800">Belajar</h3>
+      <p class="text-sm text-gray-600 mt-2">Continuous Learning</p>
+      <div class="mt-3">
+       <div class="bg-gray-200 rounded-full h-2">
+        <div class="bg-green-500 h-2 rounded-full" style="width: 95%"></div>
+       </div><span class="text-xs text-gray-500 mt-1 block">95% - Expert</span>
+      </div>
+     </div>
+     <div class="skill-item bg-white p-6 rounded-lg shadow-md text-center fade-in cursor-pointer" onclick="showSkillDetail('problem-solving')"><i class="fas fa-code text-4xl text-red-500 mb-4"></i>
+      <h3 class="font-semibold text-gray-800">Problem Solving</h3>
+      <p class="text-sm text-gray-600 mt-2">Logical Thinking</p>
+      <div class="mt-3">
+       <div class="bg-gray-200 rounded-full h-2">
+        <div class="bg-red-500 h-2 rounded-full" style="width: 85%"></div>
+       </div><span class="text-xs text-gray-500 mt-1 block">85% - Mahir</span>
+      </div>
+     </div>
+     <div class="skill-item bg-white p-6 rounded-lg shadow-md text-center fade-in cursor-pointer" onclick="showSkillDetail('responsive')"><i class="fas fa-mobile-alt text-4xl text-indigo-500 mb-4"></i>
+      <h3 class="font-semibold text-gray-800">Responsive</h3>
+      <p class="text-sm text-gray-600 mt-2">Mobile First</p>
+      <div class="mt-3">
+       <div class="bg-gray-200 rounded-full h-2">
+        <div class="bg-indigo-500 h-2 rounded-full" style="width: 90%"></div>
+       </div><span class="text-xs text-gray-500 mt-1 block">90% - Expert</span>
+      </div>
+     </div>
+     <div class="skill-item bg-white p-6 rounded-lg shadow-md text-center fade-in cursor-pointer" onclick="showSkillDetail('kreativitas')"><i class="fas fa-lightbulb text-4xl text-yellow-400 mb-4"></i>
+      <h3 class="font-semibold text-gray-800">Kreativitas</h3>
+      <p class="text-sm text-gray-600 mt-2">Creative Thinking</p>
+      <div class="mt-3">
+       <div class="bg-gray-200 rounded-full h-2">
+        <div class="bg-yellow-400 h-2 rounded-full" style="width: 88%"></div>
+       </div><span class="text-xs text-gray-500 mt-1 block">88% - Mahir</span>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section><!-- Projects Section -->
+  <section id="projects" class="bg-white section-padding">
+   <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-16 fade-in">
+     <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Proyek Saya</h2>
+     <div class="w-20 h-1 bg-amber-500 mx-auto"></div>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+     <div class="card-hover bg-white rounded-lg shadow-md overflow-hidden fade-in">
+      <div class="h-48 bg-gradient-to-br from-teal-400 to-teal-600 flex items-center justify-center"><i class="fas fa-globe text-white text-4xl"></i>
+      </div>
+      <div class="p-6">
+       <h3 class="text-xl font-semibold text-gray-800 mb-2">Website Sekolah</h3>
+       <p class="text-gray-600 mb-4">Website informasi sekolah dengan design modern dan responsif.</p>
+       <div class="flex flex-wrap gap-2 mb-4"><span class="bg-teal-100 text-teal-700 px-2 py-1 rounded text-sm">HTML</span> <span class="bg-teal-100 text-teal-700 px-2 py-1 rounded text-sm">CSS</span> <span class="bg-teal-100 text-teal-700 px-2 py-1 rounded text-sm">JavaScript</span>
+       </div><button onclick="showProject('school')" class="text-teal-600 hover:text-teal-800 font-semibold cursor-pointer">Lihat Detail →</button>
+      </div>
+     </div>
+     <div class="card-hover bg-white rounded-lg shadow-md overflow-hidden fade-in">
+      <div class="h-48 bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center"><i class="fas fa-calculator text-white text-4xl"></i>
+      </div>
+      <div class="p-6">
+       <h3 class="text-xl font-semibold text-gray-800 mb-2">Kalkulator Online</h3>
+       <p class="text-gray-600 mb-4">Aplikasi kalkulator sederhana dengan interface yang user-friendly.</p>
+       <div class="flex flex-wrap gap-2 mb-4"><span class="bg-amber-100 text-amber-700 px-2 py-1 rounded text-sm">HTML</span> <span class="bg-amber-100 text-amber-700 px-2 py-1 rounded text-sm">CSS</span> <span class="bg-amber-100 text-amber-700 px-2 py-1 rounded text-sm">JavaScript</span>
+       </div><button onclick="showProject('calculator')" class="text-amber-600 hover:text-amber-800 font-semibold cursor-pointer">Lihat Detail →</button>
+      </div>
+     </div>
+     <div class="card-hover bg-white rounded-lg shadow-md overflow-hidden fade-in">
+      <div class="h-48 bg-gradient-to-br from-teal-500 to-teal-700 flex items-center justify-center"><i class="fas fa-gamepad text-white text-4xl"></i>
+      </div>
+      <div class="p-6">
+       <h3 class="text-xl font-semibold text-gray-800 mb-2">Game Sederhana</h3>
+       <p class="text-gray-600 mb-4">Game puzzle sederhana menggunakan JavaScript untuk logika permainan.</p>
+       <div class="flex flex-wrap gap-2 mb-4"><span class="bg-teal-100 text-teal-700 px-2 py-1 rounded text-sm">HTML</span> <span class="bg-teal-100 text-teal-700 px-2 py-1 rounded text-sm">CSS</span> <span class="bg-teal-100 text-teal-700 px-2 py-1 rounded text-sm">JavaScript</span>
+       </div><button onclick="showProject('game')" class="text-teal-600 hover:text-teal-800 font-semibold cursor-pointer">Lihat Detail →</button>
+      </div>
+     </div>
+     <div class="card-hover bg-white rounded-lg shadow-md overflow-hidden fade-in">
+      <div class="h-48 bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center"><i class="fas fa-list text-white text-4xl"></i>
+      </div>
+      <div class="p-6">
+       <h3 class="text-xl font-semibold text-gray-800 mb-2">Todo List App</h3>
+       <p class="text-gray-600 mb-4">Aplikasi manajemen tugas dengan fitur tambah, edit, dan hapus.</p>
+       <div class="flex flex-wrap gap-2 mb-4"><span class="bg-amber-100 text-amber-700 px-2 py-1 rounded text-sm">HTML</span> <span class="bg-amber-100 text-amber-700 px-2 py-1 rounded text-sm">CSS</span> <span class="bg-amber-100 text-amber-700 px-2 py-1 rounded text-sm">JavaScript</span>
+       </div><button onclick="showProject('todo')" class="text-amber-600 hover:text-amber-800 font-semibold cursor-pointer">Lihat Detail →</button>
+      </div>
+     </div>
+     <div class="card-hover bg-white rounded-lg shadow-md overflow-hidden fade-in">
+      <div class="h-48 bg-gradient-to-br from-teal-600 to-teal-800 flex items-center justify-center"><i class="fas fa-clock text-white text-4xl"></i>
+      </div>
+      <div class="p-6">
+       <h3 class="text-xl font-semibold text-gray-800 mb-2">Digital Clock</h3>
+       <p class="text-gray-600 mb-4">Jam digital dengan tampilan waktu real-time dan design menarik.</p>
+       <div class="flex flex-wrap gap-2 mb-4"><span class="bg-teal-100 text-teal-700 px-2 py-1 rounded text-sm">HTML</span> <span class="bg-teal-100 text-teal-700 px-2 py-1 rounded text-sm">CSS</span> <span class="bg-teal-100 text-teal-700 px-2 py-1 rounded text-sm">JavaScript</span>
+       </div><button onclick="showProject('clock')" class="text-teal-600 hover:text-teal-800 font-semibold cursor-pointer">Lihat Detail →</button>
+      </div>
+     </div>
+     <div class="card-hover bg-white rounded-lg shadow-md overflow-hidden fade-in">
+      <div class="h-48 bg-gradient-to-br from-amber-600 to-amber-800 flex items-center justify-center"><i class="fas fa-user text-white text-4xl"></i>
+      </div>
+      <div class="p-6">
+       <h3 class="text-xl font-semibold text-gray-800 mb-2">Portfolio Website</h3>
+       <p class="text-gray-600 mb-4">Website portfolio pribadi dengan design modern dan responsif.</p>
+       <div class="flex flex-wrap gap-2 mb-4"><span class="bg-amber-100 text-amber-700 px-2 py-1 rounded text-sm">HTML</span> <span class="bg-amber-100 text-amber-700 px-2 py-1 rounded text-sm">CSS</span> <span class="bg-amber-100 text-amber-700 px-2 py-1 rounded text-sm">JavaScript</span>
+       </div><button onclick="showProject('portfolio')" class="text-amber-600 hover:text-amber-800 font-semibold cursor-pointer">Lihat Detail →</button>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section><!-- Contact Section -->
+  <section id="contact" class="bg-gray-50 section-padding">
+   <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-16 fade-in">
+     <h2 id="contact-title" class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Hubungi Saya</h2>
+     <div class="w-20 h-1 bg-amber-500 mx-auto"></div>
+    </div>
+    <div class="grid md:grid-cols-2 gap-12">
+     <div class="fade-in">
+      <h3 class="text-2xl font-bold text-gray-800 mb-6">Mari Berkolaborasi!</h3>
+      <p class="text-gray-600 mb-8">Saya selalu terbuka untuk belajar hal baru dan berkolaborasi dalam proyek-proyek menarik. Jangan ragu untuk menghubungi saya!</p>
+      <div class="space-y-4">
+       <div class="flex items-center"><i class="fas fa-envelope text-teal-600 text-xl mr-4"></i> <span class="text-gray-700">barror.student@email.com</span>
+       </div>
+       <div class="flex items-center"><i class="fas fa-phone text-teal-600 text-xl mr-4"></i> <span class="text-gray-700">+62 xxx-xxxx-xxxx</span>
+       </div>
+       <div class="flex items-center"><i class="fas fa-map-marker-alt text-teal-600 text-xl mr-4"></i> <span class="text-gray-700">IBS PKMKK (Islamic Boarding School Padepokan Kyai Mudrikah Kembang Kuning)</span>
+       </div>
+      </div>
+      <div class="flex space-x-4 mt-8"><a href="#" class="bg-teal-600 text-white p-3 rounded-full hover:bg-teal-700 transition duration-300"> <i class="fab fa-instagram"></i> </a> <a href="#" class="bg-teal-600 text-white p-3 rounded-full hover:bg-teal-700 transition duration-300"> <i class="fab fa-github"></i> </a> <a href="#" class="bg-teal-600 text-white p-3 rounded-full hover:bg-teal-700 transition duration-300"> <i class="fab fa-linkedin"></i> </a> <a href="#" class="bg-amber-500 text-white p-3 rounded-full hover:bg-amber-600 transition duration-300"> <i class="fab fa-whatsapp"></i> </a>
+      </div>
+     </div>
+     <div class="fade-in">
+      <form id="contact-form" class="bg-white p-8 rounded-lg shadow-md">
+       <div class="mb-6"><label for="name" class="block text-gray-700 font-semibold mb-2">Nama</label> <input type="text" id="name" name="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-teal-600" required>
+       </div>
+       <div class="mb-6"><label for="email" class="block text-gray-700 font-semibold mb-2">Email</label> <input type="email" id="email" name="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-teal-600" required>
+       </div>
+       <div class="mb-6"><label for="message" class="block text-gray-700 font-semibold mb-2">Pesan</label> <textarea id="message" name="message" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-teal-600" required></textarea>
+       </div><button type="submit" class="w-full bg-teal-600 text-white py-3 rounded-lg font-semibold hover:bg-teal-700 transition duration-300"> Kirim Pesan </button>
+      </form>
+     </div>
+    </div>
+   </div>
+  </section><!-- Project Modal -->
+  <div id="project-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center p-4">
+   <div class="bg-white rounded-lg max-w-4xl w-full max-h-[90vh] overflow-y-auto">
+    <div class="p-6 border-b border-gray-200 flex justify-between items-center">
+     <h3 id="modal-title" class="text-2xl font-bold text-gray-800"></h3><button onclick="closeModal()" class="text-gray-500 hover:text-gray-700 text-2xl"> <i class="fas fa-times"></i> </button>
+    </div>
+    <div id="modal-content" class="p-6"><!-- Content will be loaded here -->
+    </div>
+   </div>
+  </div><!-- Footer -->
+  <footer class="bg-gray-800 text-white py-8">
+   <div class="max-w-6xl mx-auto px-4 text-center">
+    <p id="footer-text" class="text-gray-300">© 2024 BARROR ANNABILLUTTHORIQ. All rights reserved.</p>
+    <p class="text-gray-400 mt-2">Made with❤️ by BARROR</p>
+   </div>
+  </footer>
+  <script>
+        // Default configuration
+        const defaultConfig = {
+            full_name: "BARROR ANNABILLUTTHORIQ",
+            hero_description: "Pelajar Kelas IX | Calon Web Developer",
+            about_description: "Halo! Saya BARROR ANNABILLUTTHORIQ, seorang pelajar kelas IX di IBS PKMKK (Islamic Boarding School Padepokan Kyai Mudrikah Kembang Kuning). Meskipun masih berusia 13 tahun, saya memiliki passion yang besar dalam dunia teknologi, khususnya web development.",
+            contact_title: "Hubungi Saya",
+            footer_text: "© 2024 BARROR ANNABILLUTTHORIQ. All rights reserved."
+        };
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+                // Close mobile menu if open
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Fade in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Messages storage
+        let messages = JSON.parse(localStorage.getItem('portfolio-messages') || '[]');
+        
+        // Contact form handling
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const name = formData.get('name');
+            const email = formData.get('email');
+            const message = formData.get('message');
+            
+            // Save message
+            const newMessage = {
+                id: Date.now(),
+                name: name,
+                email: email,
+                message: message,
+                timestamp: new Date().toLocaleString('id-ID'),
+                read: false
+            };
+            
+            messages.unshift(newMessage);
+            localStorage.setItem('portfolio-messages', JSON.stringify(messages));
+            
+            // Show success message
+            const button = this.querySelector('button[type="submit"]');
+            const originalText = button.textContent;
+            button.textContent = 'Pesan Berhasil Dikirim!';
+            button.style.backgroundColor = '#10b981';
+            
+            // Reset form
+            this.reset();
+            
+            // Reset button after 3 seconds
+            setTimeout(() => {
+                button.textContent = originalText;
+                button.style.backgroundColor = '';
+            }, 3000);
+            
+            // Update message count
+            updateMessageCount();
+        });
+
+        // Typing animation for hero description
+        function typeWriter(element, text, speed = 100) {
+            let i = 0;
+            element.textContent = '';
+            element.classList.add('typing-animation');
+            
+            function type() {
+                if (i < text.length) {
+                    element.textContent += text.charAt(i);
+                    i++;
+                    setTimeout(type, speed);
+                } else {
+                    element.classList.remove('typing-animation');
+                }
+            }
+            type();
+        }
+
+        // Start typing animation when page loads
+        window.addEventListener('load', () => {
+            const heroDesc = document.getElementById('hero-description');
+            setTimeout(() => {
+                typeWriter(heroDesc, defaultConfig.hero_description, 80);
+            }, 1000);
+        });
+
+        // Element SDK implementation
+        async function onConfigChange(config) {
+            // Update hero name
+            const heroName = document.getElementById('hero-name');
+            if (heroName) {
+                heroName.textContent = config.full_name || defaultConfig.full_name;
+            }
+
+            // Update hero description
+            const heroDescription = document.getElementById('hero-description');
+            if (heroDescription) {
+                heroDescription.textContent = config.hero_description || defaultConfig.hero_description;
+            }
+
+            // Update about description
+            const aboutDescription = document.getElementById('about-description');
+            if (aboutDescription) {
+                aboutDescription.textContent = config.about_description || defaultConfig.about_description;
+            }
+
+            // Update contact title
+            const contactTitle = document.getElementById('contact-title');
+            if (contactTitle) {
+                contactTitle.textContent = config.contact_title || defaultConfig.contact_title;
+            }
+
+            // Update footer text
+            const footerText = document.getElementById('footer-text');
+            if (footerText) {
+                footerText.textContent = config.footer_text || defaultConfig.footer_text;
+            }
+        }
+
+        function mapToCapabilities(config) {
+            return {
+                recolorables: [],
+                borderables: [],
+                fontEditable: undefined,
+                fontSizeable: undefined
+            };
+        }
+
+        function mapToEditPanelValues(config) {
+            return new Map([
+                ["full_name", config.full_name || defaultConfig.full_name],
+                ["hero_description", config.hero_description || defaultConfig.hero_description],
+                ["about_description", config.about_description || defaultConfig.about_description],
+                ["contact_title", config.contact_title || defaultConfig.contact_title],
+                ["footer_text", config.footer_text || defaultConfig.footer_text]
+            ]);
+        }
+
+        // Project Modal Functions
+        function showProject(projectType) {
+            const modal = document.getElementById('project-modal');
+            const modalTitle = document.getElementById('modal-title');
+            const modalContent = document.getElementById('modal-content');
+            
+            modal.classList.remove('hidden');
+            
+            switch(projectType) {
+                case 'school':
+                    modalTitle.textContent = 'Website Sekolah IBS PKMKK';
+                    modalContent.innerHTML = `
+                        <div class="space-y-6">
+                            <div class="bg-gradient-to-br from-teal-400 to-teal-600 p-8 rounded-lg text-white text-center">
+                                <i class="fas fa-school text-6xl mb-4"></i>
+                                <h4 class="text-2xl font-bold">IBS PKMKK</h4>
+                                <p class="text-teal-100">Islamic Boarding School Padepokan Kyai Mudrikah Kembang Kuning</p>
+                            </div>
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <h5 class="font-bold text-gray-800 mb-3">Tentang Sekolah</h5>
+                                    <p class="text-gray-600 mb-4">IBS PKMKK adalah sebuah pondok pesantren modern yang menggabungkan pendidikan agama dan umum dengan fasilitas terbaik.</p>
+                                    <ul class="text-gray-600 space-y-2">
+                                        <li>• Pendidikan berbasis Islam</li>
+                                        <li>• Fasilitas modern dan lengkap</li>
+                                        <li>• Tenaga pengajar berpengalaman</li>
+                                        <li>• Program tahfidz Al-Quran</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-gray-800 mb-3">Fitur Website</h5>
+                                    <ul class="text-gray-600 space-y-2">
+                                        <li>• Informasi profil sekolah</li>
+                                        <li>• Program pendidikan</li>
+                                        <li>• Galeri kegiatan</li>
+                                        <li>• Kontak dan pendaftaran</li>
+                                        <li>• Berita dan pengumuman</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    break;
+                    
+                case 'calculator':
+                    modalTitle.textContent = 'Kalkulator Online';
+                    modalContent.innerHTML = `
+                        <div class="space-y-6">
+                            <div class="bg-gradient-to-br from-amber-400 to-amber-600 p-6 rounded-lg">
+                                <div class="bg-white rounded-lg p-4 max-w-sm mx-auto">
+                                    <div class="bg-gray-800 text-white p-4 rounded mb-4 text-right text-2xl font-mono" id="calc-display">0</div>
+                                    <div class="grid grid-cols-4 gap-2">
+                                        <button onclick="clearCalc()" class="bg-red-500 text-white p-3 rounded hover:bg-red-600">C</button>
+                                        <button onclick="calcInput('/')" class="bg-gray-300 p-3 rounded hover:bg-gray-400">÷</button>
+                                        <button onclick="calcInput('*')" class="bg-gray-300 p-3 rounded hover:bg-gray-400">×</button>
+                                        <button onclick="deleteLast()" class="bg-gray-300 p-3 rounded hover:bg-gray-400">⌫</button>
+                                        
+                                        <button onclick="calcInput('7')" class="bg-gray-100 p-3 rounded hover:bg-gray-200">7</button>
+                                        <button onclick="calcInput('8')" class="bg-gray-100 p-3 rounded hover:bg-gray-200">8</button>
+                                        <button onclick="calcInput('9')" class="bg-gray-100 p-3 rounded hover:bg-gray-200">9</button>
+                                        <button onclick="calcInput('-')" class="bg-gray-300 p-3 rounded hover:bg-gray-400">-</button>
+                                        
+                                        <button onclick="calcInput('4')" class="bg-gray-100 p-3 rounded hover:bg-gray-200">4</button>
+                                        <button onclick="calcInput('5')" class="bg-gray-100 p-3 rounded hover:bg-gray-200">5</button>
+                                        <button onclick="calcInput('6')" class="bg-gray-100 p-3 rounded hover:bg-gray-200">6</button>
+                                        <button onclick="calcInput('+')" class="bg-gray-300 p-3 rounded hover:bg-gray-400">+</button>
+                                        
+                                        <button onclick="calcInput('1')" class="bg-gray-100 p-3 rounded hover:bg-gray-200">1</button>
+                                        <button onclick="calcInput('2')" class="bg-gray-100 p-3 rounded hover:bg-gray-200">2</button>
+                                        <button onclick="calcInput('3')" class="bg-gray-100 p-3 rounded hover:bg-gray-200">3</button>
+                                        <button onclick="calculate()" class="bg-amber-500 text-white p-3 rounded hover:bg-amber-600 row-span-2">=</button>
+                                        
+                                        <button onclick="calcInput('0')" class="bg-gray-100 p-3 rounded hover:bg-gray-200 col-span-2">0</button>
+                                        <button onclick="calcInput('.')" class="bg-gray-100 p-3 rounded hover:bg-gray-200">.</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-gray-600">Kalkulator sederhana dengan operasi dasar matematika. Coba lakukan perhitungan di atas!</p>
+                            </div>
+                        </div>
+                    `;
+                    break;
+                    
+                case 'game':
+                    modalTitle.textContent = 'Game Tebak Angka';
+                    modalContent.innerHTML = `
+                        <div class="space-y-6">
+                            <div class="bg-gradient-to-br from-teal-500 to-teal-700 p-6 rounded-lg text-white text-center">
+                                <i class="fas fa-gamepad text-4xl mb-4"></i>
+                                <h4 class="text-xl font-bold mb-2">Game Tebak Angka</h4>
+                                <p>Tebak angka antara 1-100!</p>
+                            </div>
+                            <div class="bg-white border-2 border-teal-200 rounded-lg p-6 text-center">
+                                <div id="game-message" class="text-lg mb-4">Saya memikirkan angka antara 1-100. Coba tebak!</div>
+                                <div class="mb-4">
+                                    <input type="number" id="guess-input" min="1" max="100" class="border-2 border-gray-300 rounded-lg px-4 py-2 text-center text-xl w-32" placeholder="?">
+                                </div>
+                                <button onclick="makeGuess()" class="bg-teal-600 text-white px-6 py-2 rounded-lg hover:bg-teal-700 mr-2">Tebak!</button>
+                                <button onclick="resetGame()" class="bg-gray-500 text-white px-6 py-2 rounded-lg hover:bg-gray-600">Reset</button>
+                                <div id="attempts" class="mt-4 text-gray-600">Percobaan: 0</div>
+                            </div>
+                        </div>
+                    `;
+                    initGame();
+                    break;
+                    
+                case 'todo':
+                    modalTitle.textContent = 'Todo List App';
+                    modalContent.innerHTML = `
+                        <div class="space-y-6">
+                            <div class="bg-gradient-to-br from-amber-500 to-amber-700 p-6 rounded-lg text-white">
+                                <h4 class="text-xl font-bold mb-2">Daftar Tugas</h4>
+                                <p>Kelola tugas harian Anda dengan mudah</p>
+                            </div>
+                            <div class="bg-white border-2 border-amber-200 rounded-lg p-6">
+                                <div class="flex mb-4">
+                                    <input type="text" id="todo-input" placeholder="Tambah tugas baru..." class="flex-1 border-2 border-gray-300 rounded-l-lg px-4 py-2">
+                                    <button onclick="addTodo()" class="bg-amber-600 text-white px-6 py-2 rounded-r-lg hover:bg-amber-700">Tambah</button>
+                                </div>
+                                <ul id="todo-list" class="space-y-2">
+                                    <!-- Todo items will be added here -->
+                                </ul>
+                            </div>
+                        </div>
+                    `;
+                    break;
+                    
+                case 'clock':
+                    modalTitle.textContent = 'Digital Clock';
+                    modalContent.innerHTML = `
+                        <div class="space-y-6">
+                            <div class="bg-gradient-to-br from-teal-600 to-teal-800 p-8 rounded-lg text-white text-center">
+                                <div id="digital-clock" class="text-6xl font-mono font-bold mb-4">00:00:00</div>
+                                <div id="digital-date" class="text-xl">Loading...</div>
+                            </div>
+                            <div class="grid md:grid-cols-3 gap-4 text-center">
+                                <div class="bg-teal-50 p-4 rounded-lg">
+                                    <div class="text-2xl font-bold text-teal-700" id="hours">00</div>
+                                    <div class="text-gray-600">Jam</div>
+                                </div>
+                                <div class="bg-teal-50 p-4 rounded-lg">
+                                    <div class="text-2xl font-bold text-teal-700" id="minutes">00</div>
+                                    <div class="text-gray-600">Menit</div>
+                                </div>
+                                <div class="bg-teal-50 p-4 rounded-lg">
+                                    <div class="text-2xl font-bold text-teal-700" id="seconds">00</div>
+                                    <div class="text-gray-600">Detik</div>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    startClock();
+                    break;
+                    
+                case 'portfolio':
+                    modalTitle.textContent = 'Portfolio Website';
+                    modalContent.innerHTML = `
+                        <div class="space-y-6">
+                            <div class="bg-gradient-to-br from-amber-600 to-amber-800 p-6 rounded-lg text-white text-center">
+                                <i class="fas fa-user-circle text-4xl mb-4"></i>
+                                <h4 class="text-xl font-bold">Portfolio Website BARROR</h4>
+                                <p>Website yang sedang Anda lihat sekarang!</p>
+                            </div>
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <h5 class="font-bold text-gray-800 mb-3">Fitur Website</h5>
+                                    <ul class="text-gray-600 space-y-2">
+                                        <li>• Hero section dengan animasi typing</li>
+                                        <li>• Profil dan biodata lengkap</li>
+                                        <li>• Showcase keahlian</li>
+                                        <li>• Galeri proyek interaktif</li>
+                                        <li>• Form kontak yang fungsional</li>
+                                        <li>• Design responsif</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-gray-800 mb-3">Teknologi</h5>
+                                    <ul class="text-gray-600 space-y-2">
+                                        <li>• HTML5 semantic</li>
+                                        <li>• CSS3 dengan animasi</li>
+                                        <li>• JavaScript ES6+</li>
+                                        <li>• Tailwind CSS framework</li>
+                                        <li>• Font Awesome icons</li>
+                                        <li>• Responsive design</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    break;
+            }
+        }
+        
+        function closeModal() {
+            document.getElementById('project-modal').classList.add('hidden');
+        }
+        
+        // Calculator functions
+        let calcExpression = '';
+        let calcDisplay = '0';
+        
+        function calcInput(value) {
+            const display = document.getElementById('calc-display');
+            if (calcDisplay === '0' && value !== '.') {
+                calcDisplay = value;
+            } else {
+                calcDisplay += value;
+            }
+            display.textContent = calcDisplay;
+            calcExpression = calcDisplay;
+        }
+        
+        function clearCalc() {
+            calcDisplay = '0';
+            calcExpression = '';
+            document.getElementById('calc-display').textContent = calcDisplay;
+        }
+        
+        function deleteLast() {
+            if (calcDisplay.length > 1) {
+                calcDisplay = calcDisplay.slice(0, -1);
+            } else {
+                calcDisplay = '0';
+            }
+            document.getElementById('calc-display').textContent = calcDisplay;
+            calcExpression = calcDisplay;
+        }
+        
+        function calculate() {
+            try {
+                const result = eval(calcExpression.replace('×', '*').replace('÷', '/'));
+                calcDisplay = result.toString();
+                document.getElementById('calc-display').textContent = calcDisplay;
+                calcExpression = calcDisplay;
+            } catch (error) {
+                calcDisplay = 'Error';
+                document.getElementById('calc-display').textContent = calcDisplay;
+            }
+        }
+        
+        // Game functions
+        let randomNumber;
+        let attempts;
+        
+        function initGame() {
+            randomNumber = Math.floor(Math.random() * 100) + 1;
+            attempts = 0;
+        }
+        
+        function makeGuess() {
+            const guessInput = document.getElementById('guess-input');
+            const message = document.getElementById('game-message');
+            const attemptsDiv = document.getElementById('attempts');
+            
+            const guess = parseInt(guessInput.value);
+            if (isNaN(guess) || guess < 1 || guess > 100) {
+                message.textContent = 'Masukkan angka antara 1-100!';
+                return;
+            }
+            
+            attempts++;
+            
+            if (guess === randomNumber) {
+                message.textContent = `🎉 Selamat! Anda berhasil menebak angka ${randomNumber} dalam ${attempts} percobaan!`;
+                message.className = 'text-lg mb-4 text-green-600 font-bold';
+            } else if (guess < randomNumber) {
+                message.textContent = 'Terlalu kecil! Coba angka yang lebih besar.';
+                message.className = 'text-lg mb-4 text-blue-600';
+            } else {
+                message.textContent = 'Terlalu besar! Coba angka yang lebih kecil.';
+                message.className = 'text-lg mb-4 text-red-600';
+            }
+            
+            attemptsDiv.textContent = `Percobaan: ${attempts}`;
+            guessInput.value = '';
+        }
+        
+        function resetGame() {
+            initGame();
+            document.getElementById('game-message').textContent = 'Saya memikirkan angka antara 1-100. Coba tebak!';
+            document.getElementById('game-message').className = 'text-lg mb-4';
+            document.getElementById('attempts').textContent = 'Percobaan: 0';
+            document.getElementById('guess-input').value = '';
+        }
+        
+        // Todo functions
+        let todos = [];
+        
+        function addTodo() {
+            const input = document.getElementById('todo-input');
+            const text = input.value.trim();
+            
+            if (text) {
+                todos.push({
+                    id: Date.now(),
+                    text: text,
+                    completed: false
+                });
+                input.value = '';
+                renderTodos();
+            }
+        }
+        
+        function toggleTodo(id) {
+            todos = todos.map(todo => 
+                todo.id === id ? { ...todo, completed: !todo.completed } : todo
+            );
+            renderTodos();
+        }
+        
+        function deleteTodo(id) {
+            todos = todos.filter(todo => todo.id !== id);
+            renderTodos();
+        }
+        
+        function renderTodos() {
+            const list = document.getElementById('todo-list');
+            list.innerHTML = '';
+            
+            todos.forEach(todo => {
+                const li = document.createElement('li');
+                li.className = `flex items-center justify-between p-3 border rounded-lg ${todo.completed ? 'bg-green-50 border-green-200' : 'bg-gray-50 border-gray-200'}`;
+                li.innerHTML = `
+                    <div class="flex items-center">
+                        <input type="checkbox" ${todo.completed ? 'checked' : ''} 
+                               onchange="toggleTodo(${todo.id})" 
+                               class="mr-3 w-4 h-4 text-amber-600">
+                        <span class="${todo.completed ? 'line-through text-gray-500' : 'text-gray-800'}">${todo.text}</span>
+                    </div>
+                    <button onclick="deleteTodo(${todo.id})" class="text-red-500 hover:text-red-700">
+                        <i class="fas fa-trash"></i>
+                    </button>
+                `;
+                list.appendChild(li);
+            });
+        }
+        
+        // Clock functions
+        let clockInterval;
+        
+        function startClock() {
+            updateClock();
+            clockInterval = setInterval(updateClock, 1000);
+        }
+        
+        function updateClock() {
+            const now = new Date();
+            const hours = now.getHours().toString().padStart(2, '0');
+            const minutes = now.getMinutes().toString().padStart(2, '0');
+            const seconds = now.getSeconds().toString().padStart(2, '0');
+            
+            const days = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'];
+            const months = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 
+                           'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
+            
+            const dayName = days[now.getDay()];
+            const day = now.getDate();
+            const month = months[now.getMonth()];
+            const year = now.getFullYear();
+            
+            const clockElement = document.getElementById('digital-clock');
+            const dateElement = document.getElementById('digital-date');
+            const hoursElement = document.getElementById('hours');
+            const minutesElement = document.getElementById('minutes');
+            const secondsElement = document.getElementById('seconds');
+            
+            if (clockElement) clockElement.textContent = `${hours}:${minutes}:${seconds}`;
+            if (dateElement) dateElement.textContent = `${dayName}, ${day} ${month} ${year}`;
+            if (hoursElement) hoursElement.textContent = hours;
+            if (minutesElement) minutesElement.textContent = minutes;
+            if (secondsElement) secondsElement.textContent = seconds;
+        }
+        
+        // Close modal when clicking outside
+        document.getElementById('project-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+
+        // Skill detail functions
+        function showSkillDetail(skillType) {
+            const modal = document.getElementById('project-modal');
+            const modalTitle = document.getElementById('modal-title');
+            const modalContent = document.getElementById('modal-content');
+            
+            modal.classList.remove('hidden');
+            
+            const skillData = {
+                'html': {
+                    title: 'HTML - HyperText Markup Language',
+                    icon: 'fab fa-html5',
+                    color: 'orange-500',
+                    level: '85%',
+                    description: 'Bahasa markup untuk membuat struktur halaman web',
+                    skills: [
+                        'Semantic HTML5 elements',
+                        'Form handling dan validasi',
+                        'Accessibility (ARIA)',
+                        'Meta tags dan SEO',
+                        'Multimedia integration'
+                    ],
+                    projects: ['Website Sekolah', 'Portfolio', 'Todo List App']
+                },
+                'css': {
+                    title: 'CSS - Cascading Style Sheets',
+                    icon: 'fab fa-css3-alt',
+                    color: 'blue-500',
+                    level: '80%',
+                    description: 'Bahasa styling untuk mendesain tampilan web',
+                    skills: [
+                        'Flexbox dan Grid Layout',
+                        'Responsive Design',
+                        'CSS Animations',
+                        'Tailwind CSS Framework',
+                        'CSS Variables'
+                    ],
+                    projects: ['Portfolio Website', 'Digital Clock', 'Kalkulator']
+                },
+                'javascript': {
+                    title: 'JavaScript - Programming Language',
+                    icon: 'fab fa-js-square',
+                    color: 'yellow-500',
+                    level: '75%',
+                    description: 'Bahasa pemrograman untuk interaktivitas web',
+                    skills: [
+                        'DOM Manipulation',
+                        'Event Handling',
+                        'Local Storage',
+                        'Async/Await',
+                        'ES6+ Features'
+                    ],
+                    projects: ['Game Tebak Angka', 'Todo List', 'Kalkulator Online']
+                },
+                'design': {
+                    title: 'UI/UX Design',
+                    icon: 'fas fa-paint-brush',
+                    color: 'purple-500',
+                    level: '70%',
+                    description: 'Desain antarmuka dan pengalaman pengguna',
+                    skills: [
+                        'Color Theory',
+                        'Typography',
+                        'Layout Principles',
+                        'User Experience',
+                        'Prototyping'
+                    ],
+                    projects: ['Portfolio Design', 'Website Sekolah UI', 'App Interfaces']
+                },
+                'belajar': {
+                    title: 'Continuous Learning',
+                    icon: 'fas fa-book',
+                    color: 'green-500',
+                    level: '95%',
+                    description: 'Kemampuan belajar dan adaptasi yang tinggi',
+                    skills: [
+                        'Self-directed Learning',
+                        'Research Skills',
+                        'Documentation Reading',
+                        'Online Courses',
+                        'Practice Projects'
+                    ],
+                    projects: ['Semua project adalah hasil belajar mandiri']
+                },
+                'problem-solving': {
+                    title: 'Problem Solving',
+                    icon: 'fas fa-code',
+                    color: 'red-500',
+                    level: '85%',
+                    description: 'Kemampuan memecahkan masalah secara logis',
+                    skills: [
+                        'Logical Thinking',
+                        'Debugging',
+                        'Algorithm Design',
+                        'Code Optimization',
+                        'Error Handling'
+                    ],
+                    projects: ['Game Logic', 'Calculator Functions', 'Form Validation']
+                },
+                'responsive': {
+                    title: 'Responsive Design',
+                    icon: 'fas fa-mobile-alt',
+                    color: 'indigo-500',
+                    level: '90%',
+                    description: 'Desain yang adaptif di semua perangkat',
+                    skills: [
+                        'Mobile-First Approach',
+                        'Media Queries',
+                        'Flexible Layouts',
+                        'Touch-Friendly UI',
+                        'Cross-Browser Testing'
+                    ],
+                    projects: ['Portfolio Website', 'Semua project responsive']
+                },
+                'kreativitas': {
+                    title: 'Creative Thinking',
+                    icon: 'fas fa-lightbulb',
+                    color: 'yellow-400',
+                    level: '88%',
+                    description: 'Kemampuan berpikir kreatif dan inovatif',
+                    skills: [
+                        'Creative Problem Solving',
+                        'Design Innovation',
+                        'User Experience Ideas',
+                        'Interactive Features',
+                        'Visual Storytelling'
+                    ],
+                    projects: ['Interactive Portfolio', 'Game Design', 'UI Animations']
+                }
+            };
+            
+            const skill = skillData[skillType];
+            modalTitle.textContent = skill.title;
+            modalContent.innerHTML = `
+                <div class="space-y-6">
+                    <div class="bg-gradient-to-br from-${skill.color} to-${skill.color.replace('500', '700')} p-6 rounded-lg text-white text-center">
+                        <i class="${skill.icon} text-6xl mb-4"></i>
+                        <h4 class="text-2xl font-bold mb-2">${skill.title}</h4>
+                        <p class="text-white/90">${skill.description}</p>
+                        <div class="mt-4">
+                            <div class="bg-white/20 rounded-full h-3 mb-2">
+                                <div class="bg-white h-3 rounded-full" style="width: ${skill.level}"></div>
+                            </div>
+                            <span class="text-white font-semibold">${skill.level} Proficiency</span>
+                        </div>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h5 class="font-bold text-gray-800 mb-3">Keahlian Spesifik</h5>
+                            <ul class="text-gray-600 space-y-2">
+                                ${skill.skills.map(s => `<li>• ${s}</li>`).join('')}
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-gray-800 mb-3">Digunakan di Project</h5>
+                            <ul class="text-gray-600 space-y-2">
+                                ${skill.projects.map(p => `<li>• ${p}</li>`).join('')}
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+        
+        // Message functions
+        function updateMessageCount() {
+            const unreadCount = messages.filter(m => !m.read).length;
+            const countElement = document.getElementById('message-count');
+            if (unreadCount > 0) {
+                countElement.textContent = unreadCount;
+                countElement.classList.remove('hidden');
+            } else {
+                countElement.classList.add('hidden');
+            }
+        }
+        
+        function showMessages() {
+            const modal = document.getElementById('project-modal');
+            const modalTitle = document.getElementById('modal-title');
+            const modalContent = document.getElementById('modal-content');
+            
+            modal.classList.remove('hidden');
+            modalTitle.textContent = 'Pesan Masuk';
+            
+            if (messages.length === 0) {
+                modalContent.innerHTML = `
+                    <div class="text-center py-12">
+                        <i class="fas fa-inbox text-6xl text-gray-300 mb-4"></i>
+                        <h4 class="text-xl font-semibold text-gray-600 mb-2">Belum Ada Pesan</h4>
+                        <p class="text-gray-500">Pesan yang dikirim melalui form kontak akan muncul di sini</p>
+                    </div>
+                `;
+            } else {
+                modalContent.innerHTML = `
+                    <div class="space-y-4 max-h-96 overflow-y-auto">
+                        ${messages.map(msg => `
+                            <div class="border rounded-lg p-4 ${msg.read ? 'bg-gray-50' : 'bg-blue-50 border-blue-200'}">
+                                <div class="flex justify-between items-start mb-2">
+                                    <div>
+                                        <h5 class="font-semibold text-gray-800">${msg.name}</h5>
+                                        <p class="text-sm text-gray-600">${msg.email}</p>
+                                    </div>
+                                    <div class="text-right">
+                                        <span class="text-xs text-gray-500">${msg.timestamp}</span>
+                                        ${!msg.read ? '<span class="ml-2 bg-blue-500 text-white text-xs px-2 py-1 rounded-full">Baru</span>' : ''}
+                                    </div>
+                                </div>
+                                <p class="text-gray-700">${msg.message}</p>
+                                <div class="mt-3 flex justify-end space-x-2">
+                                    ${!msg.read ? `<button onclick="markAsRead(${msg.id})" class="text-blue-600 hover:text-blue-800 text-sm">Tandai Dibaca</button>` : ''}
+                                    <button onclick="deleteMessage(${msg.id})" class="text-red-600 hover:text-red-800 text-sm">Hapus</button>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                    <div class="mt-6 text-center">
+                        <button onclick="clearAllMessages()" class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600">
+                            Hapus Semua Pesan
+                        </button>
+                    </div>
+                `;
+            }
+        }
+        
+        function markAsRead(messageId) {
+            messages = messages.map(msg => 
+                msg.id === messageId ? { ...msg, read: true } : msg
+            );
+            localStorage.setItem('portfolio-messages', JSON.stringify(messages));
+            updateMessageCount();
+            showMessages(); // Refresh the modal
+        }
+        
+        function deleteMessage(messageId) {
+            messages = messages.filter(msg => msg.id !== messageId);
+            localStorage.setItem('portfolio-messages', JSON.stringify(messages));
+            updateMessageCount();
+            showMessages(); // Refresh the modal
+        }
+        
+        function clearAllMessages() {
+            messages = [];
+            localStorage.setItem('portfolio-messages', JSON.stringify(messages));
+            updateMessageCount();
+            showMessages(); // Refresh the modal
+        }
+        
+        // Initialize message count on page load
+        updateMessageCount();
+
+        // Initialize Element SDK
+        if (window.elementSdk) {
+            window.elementSdk.init({
+                defaultConfig,
+                onConfigChange,
+                mapToCapabilities,
+                mapToEditPanelValues
+            });
+        }
+    </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'99ec5db1c2a36035',t:'MTc2MzE4NDcyNS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
